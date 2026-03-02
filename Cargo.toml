@@ -1,0 +1,10 @@
+[package]
+name = "cli-rust-foundation"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Shared bootstrap primitives for autonomous Rust CLI projects."
+
+[dependencies]
+spinners = "4.1.1"
+
